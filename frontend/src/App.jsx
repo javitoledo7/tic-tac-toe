@@ -5,7 +5,7 @@ const TURNS = {
 
 const board = Array(9).fill(null)
 
-const Square = ({ children, updateBoard, index}) => {
+
   return (
     <div className="square">
       {children}
@@ -21,9 +21,7 @@ function App() {
       <section className="game">
         {
           board.map((_, index) => {
-            return (
-             
-            )
+
           })
         }
       </section>
